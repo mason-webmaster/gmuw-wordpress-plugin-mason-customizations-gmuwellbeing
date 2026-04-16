@@ -9,7 +9,7 @@
  * Author:            Mason Web Administration
  * Plugin URI:        https://github.com/mason-webmaster/gmuw-wordpress-plugin-mason-customizations-gmuwellbeing
  * Description:       Mason WordPress Plugin to implement custom functionality for this website
- * Version:           0.9
+ * Version:           0.10
  */
 
 
@@ -100,12 +100,10 @@ function gmuw_customizations_gmuwellbeing_custom_header_scripts(){
 		      },
 		      "educationalCredentialAwarded": "ICF Level 2 Coaching Certificate",
 		      "courseMode": "Online and Onsite",
-		      "timeRequired": "P5M",
 		      "offers": {
 		        "@type": "Offer",
 		        "price": "12750",
-		        "priceCurrency": "USD",
-		        "availability": "https://schema.org/InStock"
+		        "priceCurrency": "USD"
 		      }
 		    },
 		    {
@@ -120,7 +118,6 @@ function gmuw_customizations_gmuwellbeing_custom_header_scripts(){
 		      },
 		      "educationalCredentialAwarded": "ICF Level 2 Coaching Certificate",
 		      "programType": "Professional Certificate",
-		      "timeToComplete": "P5M",
 		      "occupationalCategory": "Leadership Coach",
 		      "offers": {
 		        "@type": "Offer",
